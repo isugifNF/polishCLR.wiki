@@ -13,4 +13,6 @@ cd merfin/src
 make -j 8
 ```
 
-Built binary is in `merfin/build/bin`, which will need to be passed in as a full path... and `module load merfin` doesn't exist on Ceres.
+Built binary is in `merfin/build/bin`, which will need to be passed in as a full path.
+
+Update: Ceres has `module load merfin`

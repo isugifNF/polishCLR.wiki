@@ -9,6 +9,7 @@
 
 * Chin, C.S., Alexander, D.H., Marks, P., Klammer, A.A., Drake, J., Heiner, C., Clum, A., Copeland, A., Huddleston, J., Eichler, E.E. and Turner, S.W., **2013**. [Nonhybrid, finished microbial genome assemblies from long-read SMRT sequencing data](https://api.semanticscholar.org/CorpusID:205421576). Nature methods, 10(6), pp.563-569.
 * Chin, C.S., Peluso, P., Sedlazeck, F.J., Nattestad, M., Concepcion, G.T., Clum, A., Dunn, C., O'Malley, R., Figueroa-Balderas, R., Morales-Cruz, A. and Cramer, G.R., **2016**. [Phased diploid genome assembly with single-molecule real-time sequencing](https://api.semanticscholar.org/CorpusID:11465102). Nature methods, 13(12), pp.1050-1054.
+  * p-contigs=primary contigs; a-contigs=alternative contigs (local alt seqs); falcon-unzip (haplotype phasing) generates p-contigs, and final haplotig set (h-contigs which is more specific than a-contigs). 
 * Kronenberg, Z.N., **Rhie, A.**, Koren, S., Concepcion, G.T., Peluso, P., Munson, K.M., Porubsky, D., Kuhn, K., Mueller, K.A., Low, W.Y. and Hiendleder, S., **2021**. [Extended haplotype-phasing of long-read de novo genome assemblies using Hi-C. Nature communications](https://www.nature.com/articles/s41467-020-20536-y), 12(1), pp.1-10.
   * "Thus, we suggest the following genome assembly workflow: (1) partially phased long-read assembly, (2) FALCON-Phase on primary contigs and haplotigs, (3) scaffolding with HI-C data, and (3) FALCON-Phase on scaffolds.
 

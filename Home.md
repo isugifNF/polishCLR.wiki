@@ -12,10 +12,17 @@
 * Kronenberg, Z.N., **Rhie, A.**, Koren, S., Concepcion, G.T., Peluso, P., Munson, K.M., Porubsky, D., Kuhn, K., Mueller, K.A., Low, W.Y. and Hiendleder, S., **2021**. [Extended haplotype-phasing of long-read de novo genome assemblies using Hi-C. Nature communications](https://www.nature.com/articles/s41467-020-20536-y), 12(1), pp.1-10.
   * "Thus, we suggest the following genome assembly workflow: (1) partially phased long-read assembly, (2) FALCON-Phase on primary contigs and haplotigs, (3) scaffolding with HI-C data, and (3) FALCON-Phase on scaffolds.
 
-**2018** purge haplotigs, purge_dups
+**2016** minimap2
+
+* Li, H., 2018. [Minimap2: pairwise alignment for nucleotide sequences](https://academic.oup.com/bioinformatics/article/34/18/3094/4994778). Bioinformatics, 34(18), pp.3094-3100.
+
+**2018** purge_haplotigs, purge_dups
 
 * Roach, M.J., Schmidt, S.A. and Borneman, A.R., 2018. [Purge Haplotigs: allelic contig reassignment for third-gen diploid genome assemblies.](https://api.semanticscholar.org/CorpusID:54039252) BMC bioinformatics, 19(1), pp.1-10.
+  * purge_haplotigs
 * Guan, D., McCarthy, S.A., Wood, J., Howe, K., Wang, Y. and Durbin, R., 2020. [Identifying and removing haplotypic duplication in primary genome assemblies](https://api.semanticscholar.org/CorpusID:202030660). Bioinformatics, 36(9), pp.2896-2898.
+  * C source code at https://github.com/dfguan/purge_dups
+  * Pipeline outline: (1) minimap2 (li, 2016), (2) create windows by contigs and self align, (3) remove haplotigs, (4) chain overlaps.. something about the shorter contig. (more detail in Supplementary Material).
 
 **2020** Merqury
 

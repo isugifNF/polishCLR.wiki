@@ -24,6 +24,7 @@
 * Guan, D., McCarthy, S.A., Wood, J., Howe, K., Wang, Y. and Durbin, R., 2020. [Identifying and removing haplotypic duplication in primary genome assemblies](https://api.semanticscholar.org/CorpusID:202030660). Bioinformatics, 36(9), pp.2896-2898.
   * C source code at https://github.com/dfguan/purge_dups
   * Pipeline outline: (1) minimap2 (li, 2016), (2) create windows by contigs and self align, (3) remove haplotigs, (4) chain overlaps.. something about the shorter contig. (more detail in Supplementary Material).
+  * "Following this [Scaff10x] with a round of polishing with Arrow closed a number of gaps, reducing contig number further and increasing contig N50" Wait... arrow merges contigs? or maybe it's Scaff10x. 
 
 **2020** Merqury
 

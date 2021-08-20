@@ -27,6 +27,20 @@
   * "Following this [Scaff10x] with a round of polishing with Arrow closed a number of gaps, reducing contig number further and increasing contig N50" Wait... arrow merges contigs? or maybe it's Scaff10x.
   * "To our knowledge, scaffolders that use long-range information, such as Scaff10X with linked reads or SALSA with Hi-C data, do not handle heterozygous overlaps. We therefore recommend applying purge_dups directly after initial assembly, prior to scaffolding."
   * "In conclusion, purge_dups can significantly improve genome assemblies by removing overlaps and haplotigs caused by sequence divergence in heterozygous regions." ... removes false dups, while retaining assembly completeness, improves scaffolding
+  * Supplemental
+  ```
+  # === input/output variables
+  pfs=*.pfs                # raw Pacbio read alignment PAF files
+  asm=all_p_ctg.fasta      # primary assembly..um do I include mito and haplo here?
+  
+  # === Purge dups commands
+  pbcstat $pfs       # will generate PB.base.cov and PB.stat
+  calcuts PB.stat > cutoffs 2> calcults.log
+  split_fa $asm > $asm.split.fa
+  minimap2 -xasm5 -DP $asm.split.fa $asm.split.fa > $asm.split.self.paf
+  purge_dups -2 -T cutoffs -c PB.base.cov $asm.split.self.paf > dups.bed 2> purge_dups.log
+  get_seqs dups.bed $asm > purged.fa 2> hap.fa        # so it separates here..haplotigs sent to stderr?
+  ```
 
 
 **2020** Merqury

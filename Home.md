@@ -12,6 +12,10 @@
 * Kronenberg, Z.N., **Rhie, A.**, Koren, S., Concepcion, G.T., Peluso, P., Munson, K.M., Porubsky, D., Kuhn, K., Mueller, K.A., Low, W.Y. and Hiendleder, S., **2021**. [Extended haplotype-phasing of long-read de novo genome assemblies using Hi-C. Nature communications](https://www.nature.com/articles/s41467-020-20536-y), 12(1), pp.1-10.
   * "Thus, we suggest the following genome assembly workflow: (1) partially phased long-read assembly, (2) FALCON-Phase on primary contigs and haplotigs, (3) scaffolding with HI-C data, and (3) FALCON-Phase on scaffolds.
 
+**2015** Longranger
+
+* Bishara, A., Liu, Y., Weng, Z., Kashef-Haghighi, D., Newburger, D.E., West, R., Sidow, A. and Batzoglou, S., 2015. [Read clouds uncover variation in complex regions of the human genome](https://genome.cshlp.org/content/25/10/1570.short). Genome research, 25(10), pp.1570-1580.
+
 **2016** minimap2
 
 * Li, H., 2016. [Minimap and miniasm: fast mapping and de novo assembly for noisy long sequences](https://api.semanticscholar.org/CorpusID:3618555). Bioinformatics, 32(14), pp.2103-2110.

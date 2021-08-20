@@ -23,3 +23,6 @@
 **2021** ag100pest update
 
 * **Childers, A.K.**, **Geib, S.M.**, **Sim, S.B.**, Poelchau, M.F., **Coates, B.S.**, Simmonds, T.J., **Scully, E.D.**, Smith, T.P., Childers, C.P., Corpuz, R.L. and Hackett, K., 2021. [The USDA-ARS Ag100Pest Initiative: High-Quality Genome Assemblies for Agricultural Pest Arthropod Research](https://api.semanticscholar.org/CorpusID:235896348). Insects, 12(7), p.626.
+  * Figure 1: general workflow
+  * Bioproject: https://www.ncbi.nlm.nih.gov/bioproject/555319
+  * "Ag100Pest began by using continuous long reads (CLRs) for assembly (details not presented herein) as the improved HiFi procedure [33] had not yet been developed"

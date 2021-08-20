@@ -51,7 +51,12 @@
 
 * **Formenti, G.**, **Rhie, A.**, Walenz, B.P., Thibaud-Nissen, F., Shafin, K., Koren, S., Myers, E.W., Jarvis, E.D. and Phillippy, A.M., 2021. [Merfin: improved variant filtering and polishing via k-mer validation](https://api.semanticscholar.org/CorpusID:236145752). bioRxiv.
 * **Formenti, G.**, **Rhie, A.**, Balacco, J., Haase, B., Mountcastle, J., Fedrigo, O., Brown, S., Capodiferro, M.R., Al-Ajli, F.O., Ambrosini, R. and Houde, P., 2021. [Complete vertebrate mitogenomes reveal widespread repeats and gene duplications](https://api.semanticscholar.org/CorpusID:233433542). Genome biology, 22(1), pp.1-22.
-* **Rhie, A.**, McCarthy, S.A., Fedrigo, O., Damas, J., **Formenti, G.**, Koren, S., Uliano-Silva, M., Chow, W., Fungtammasan, A., Kim, J. and Lee, C., 2021. [Towards complete and error-free genome assemblies of all vertebrate species](https://api.semanticscholar.org/CorpusID:233446048). Nature, 592(7856), pp.737-746.
+* **Rhie, A.**, McCarthy, S.A., Fedrigo, O., Damas, J., **Formenti, G.**, Koren, S., Uliano-Silva, M., Chow, W., Fungtammasan, A., Kim, J. and Lee, C., 2021. [Towards complete and error-free genome assemblies of all vertebrate species](https://www.ncbi.nlm.nih.gov/pmc/articles/PMC8081667/). Nature, 592(7856), pp.737-746.
+  * "Genome heterozygosity posed additional problems, because homologous haplotypes in a diploid or polyploid genome are forced together into a single consensus by standard assemblers, sometimes creating false gene duplications."
+  * Website: https://vertebrategenomesproject.org
+  * "To our knowledge, this was the first systematic analysis of many sequence technologies, assembly algorithms, and assembly parameters applied on the same individual" heh, that would be fun
+  * "After fixing a function in the PacBio FALCON software that caused artificial breaks in contigs between stretches of highly homozygous and heterozygous haplotype sequences (Supplementary Note 1, Table 2), ..." did we fix this as well?
+  * VGP assembly pipeline (v1.0): haplotype-separated CLR contigs, scaffolding with linked reads, optical maps and Hi-C, gap filling, base call polishing, manual curation (extended data **Figs 2a** (polishing after scaffolding), 3a).
 
 **2021** ag100pest update
 

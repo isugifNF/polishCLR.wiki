@@ -14,6 +14,7 @@
 
 **2016** minimap2
 
+* Li, H., 2016. [Minimap and miniasm: fast mapping and de novo assembly for noisy long sequences](https://api.semanticscholar.org/CorpusID:3618555). Bioinformatics, 32(14), pp.2103-2110.
 * Li, H., 2018. [Minimap2: pairwise alignment for nucleotide sequences](https://academic.oup.com/bioinformatics/article/34/18/3094/4994778). Bioinformatics, 34(18), pp.3094-3100.
 
 **2018** purge_haplotigs, purge_dups

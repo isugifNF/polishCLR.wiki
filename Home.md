@@ -26,3 +26,7 @@
   * Figure 1: general workflow
   * Bioproject: https://www.ncbi.nlm.nih.gov/bioproject/555319
   * "Ag100Pest began by using continuous long reads (CLRs) for assembly (details not presented herein) as the improved HiFi procedure [33] had not yet been developed"
+
+## Online Videos
+
+* [2018 Nov 8 - Best Practices for Rapid Reference Quality Genome Assembly - Webinar](https://youtu.be/HTJnhuFpM30)

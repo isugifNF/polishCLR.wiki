@@ -51,6 +51,8 @@
 **2020** Merqury
 
 * **Rhie, A.**, Walenz, B.P., Koren, S. and Phillippy, A.M., **2020**. [Merqury: reference-free quality, completeness, and phasing assessment for genome assemblies](https://api.semanticscholar.org/CorpusID:214727187). Genome biology, 21(1), pp.1-27.
+  * 
+  > For a comparison of multiple assemblies, we demonstrate Merqury on haplotype-resolved (TrioCanu [10]), pseudo-haplotype (FALCON-Unzip [9]), and mixed-haplotype (Canu [33]) assemblies of this hybrid genome.
 
 **2021** merfin, mitoVGP
 

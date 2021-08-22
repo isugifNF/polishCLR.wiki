@@ -78,7 +78,7 @@
   * Figure 1: general workflow
   * Bioproject: https://www.ncbi.nlm.nih.gov/bioproject/555319
   * "Ag100Pest began by using continuous long reads (CLRs) for assembly (details not presented herein) as the improved HiFi procedure [33] had not yet been developed"
-* Howe, K., Chow, W., Collins, J., Pelan, S., Pointon, D.L., Sims, Y., Torrance, J., Tracey, A. and Wood, J., 2021. [Significantly improving the quality of genome assemblies through curation]. Gigascience, 10(1), p.giaa153.
+* Howe, K., Chow, W., Collins, J., Pelan, S., Pointon, D.L., Sims, Y., Torrance, J., Tracey, A. and Wood, J., 2021. [Significantly improving the quality of genome assemblies through curation](https://api.semanticscholar.org/CorpusID:231304018). Gigascience, 10(1), p.giaa153.
   * gEVAL is a browser based method for evaluating quality of genome assemblies
   * "This is especially timely in the context of emerging projects that aim to assemble the genomes of very large numbers of species to highest quality possible, including the Vertebrate Genomes Project (VGP), the Darwin Tree of Life Project (DToL, darwintreeoflife.org), and the overarching Earth Biogenome Project [1, 10]."
   * "Before being loaded into gEVAL, all assemblies are run through a nextflow [38] pipeline that performs contamination detection and separation or removal as described in Table 1, combined with removal of trailing Ns [38]." 

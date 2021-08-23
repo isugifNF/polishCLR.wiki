@@ -13,6 +13,11 @@
 * Kronenberg, Z.N., **Rhie, A.**, Koren, S., Concepcion, G.T., Peluso, P., Munson, K.M., Porubsky, D., Kuhn, K., Mueller, K.A., Low, W.Y. and Hiendleder, S., **2021**. [Extended haplotype-phasing of long-read de novo genome assemblies using Hi-C. Nature communications](https://www.nature.com/articles/s41467-020-20536-y), 12(1), pp.1-10.
   * "Thus, we suggest the following genome assembly workflow: (1) partially phased long-read assembly, (2) FALCON-Phase on primary contigs and haplotigs, (3) scaffolding with HI-C data, and (3) FALCON-Phase on scaffolds.
 
+**2014** GRAAL, instaGRAAL (update in 2020, utilizes GPUs)
+
+* Marie-Nelly, H., Marbouty, M., Cournac, A., Flot, J.F., Liti, G., Parodi, D.P., Syan, S., Guillén, N., Margeot, A., Zimmer, C. and Koszul, R., 2014. [High-quality genome (re) assembly using chromosomal contact data](https://api.semanticscholar.org/CorpusID:457083). Nature communications, 5(1), pp.1-10.
+* Baudry, L., Guiglielmoni, N., Marie-Nelly, H., Cormier, A., Marbouty, M., Avia, K., Mie, Y.L., Godfroy, O., Sterck, L., Cock, J.M. and Zimmer, C., 2020. [instaGRAAL: chromosome-level quality scaffolding of genomes using a proximity ligation-based scaffolder](https://api.semanticscholar.org/CorpusID:219730049). Genome biology, 21(1), pp.1-22.
+
 **2015** Longranger
 
 * Bishara, A., Liu, Y., Weng, Z., Kashef-Haghighi, D., Newburger, D.E., West, R., Sidow, A. and Batzoglou, S., 2015. [Read clouds uncover variation in complex regions of the human genome](https://genome.cshlp.org/content/25/10/1570.short). Genome research, 25(10), pp.1570-1580.
@@ -26,6 +31,10 @@
   * gEVAL is a browser based method for evaluating quality of genome assemblies
   * "This is especially timely in the context of emerging projects that aim to assemble the genomes of very large numbers of species to highest quality possible, including the Vertebrate Genomes Project (VGP), the Darwin Tree of Life Project (DToL, darwintreeoflife.org), and the overarching Earth Biogenome Project [1, 10]."
   * "Before being loaded into gEVAL, all assemblies are run through a nextflow [38] pipeline that performs contamination detection and separation or removal as described in Table 1, combined with removal of trailing Ns [38]." 
+
+**2017** SALSA
+
+* Ghurye, J., Pop, M., Koren, S., Bickhart, D. and Chin, C.S., 2017. [Scaffolding of long read assemblies using long range contact information](https://api.semanticscholar.org/CorpusID:4029050). BMC genomics, 18(1), pp.1-11.
 
 **2018** purge_haplotigs, purge_dups
 

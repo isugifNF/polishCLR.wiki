@@ -1,6 +1,12 @@
 
 ## Timeline
 
+**2009** bwa, update in 2013, and again in 2019 to bwa-mem2
+
+* Li, H. and Durbin, R., 2009. Fast and accurate short read alignment with Burrows–Wheeler transform. bioinformatics, 25(14), pp.1754-1760.
+* Li, H., 2013. Aligning sequence reads, clone sequences and assembly contigs with BWA-MEM. arXiv preprint arXiv:1303.3997.
+* Vasimuddin, M., Misra, S., Li, H. and Aluru, S., 2019, May. Efficient architecture-aware acceleration of BWA-MEM for multicore systems. In 2019 IEEE International Parallel and Distributed Processing Symposium (IPDPS) (pp. 314-324). IEEE.
+
 **2012** FreeBayes
 
 * Garrison, E. and Marth, G., **2012**. [Haplotype-based variant detection from short-read sequencing](https://api.semanticscholar.org/CorpusID:15153602). arXiv preprint arXiv:1207.3907.

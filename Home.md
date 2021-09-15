@@ -24,9 +24,10 @@
 * Marie-Nelly, H., Marbouty, M., Cournac, A., Flot, J.F., Liti, G., Parodi, D.P., Syan, S., Guillén, N., Margeot, A., Zimmer, C. and Koszul, R., 2014. [High-quality genome (re) assembly using chromosomal contact data](https://api.semanticscholar.org/CorpusID:457083). Nature communications, 5(1), pp.1-10.
 * Baudry, L., Guiglielmoni, N., Marie-Nelly, H., Cormier, A., Marbouty, M., Avia, K., Mie, Y.L., Godfroy, O., Sterck, L., Cock, J.M. and Zimmer, C., 2020. [instaGRAAL: chromosome-level quality scaffolding of genomes using a proximity ligation-based scaffolder](https://api.semanticscholar.org/CorpusID:219730049). Genome biology, 21(1), pp.1-22.
 
-**2015** Longranger
+**2015** Longranger, BUSCO (updates in 2021)
 
 * Bishara, A., Liu, Y., Weng, Z., Kashef-Haghighi, D., Newburger, D.E., West, R., Sidow, A. and Batzoglou, S., 2015. [Read clouds uncover variation in complex regions of the human genome](https://genome.cshlp.org/content/25/10/1570.short). Genome research, 25(10), pp.1570-1580.
+* Manni, M., Berkeley, M.R., Seppey, M., Simao, F.A. and Zdobnov, E.M., 2021. BUSCO update: novel and streamlined workflows along with broader and deeper phylogenetic coverage for scoring of eukaryotic, prokaryotic, and viral genomes. arXiv preprint arXiv:2106.11799.
 
 **2016** minimap2, gEVAL
 
